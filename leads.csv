@@ -1,0 +1,11 @@
+lead_id,channel,age_min,reply_min
+L01,Search,180,
+L02,Search,95,
+L03,Search,120,70
+L04,Search,65,12
+L05,Search,15,
+L06,Referral,90,
+L07,Referral,120,85
+L08,Social,100,45
+L09,Social,120,60
+L10,Social,80,25
